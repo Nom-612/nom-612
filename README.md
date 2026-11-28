@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm NOM 👋
 
-<!--
-**Nom-612/nom-612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a backend-focused developer who also enjoys working on frontend projects. I build useful apps and keep learning by making things.
 
-Here are some ideas to get you started:
+### Tools and languages I've learned
+- C, C++, Python
+- Java with Spring Boot
+- MySQL
+- JavaScript, HTML, and CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+**KitVault**  
+A quick-commerce platform for engineering students to get urgently needed supplies delivered in minutes. I worked mainly on the backend, with some frontend contributions.
